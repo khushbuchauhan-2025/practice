@@ -1,0 +1,251 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blessing Blossom - Flower Shop</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #fff5f8;
+        }
+
+        header {
+            background: #ff4081;
+            color: white;
+            padding: 20px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h1 {
+            font-size: 27px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffe1eb;
+        }
+
+        .hero {
+            min-height: 400px;
+            background: linear-gradient(#0005, #0005),
+            url('https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=1600')
+            center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 30px;
+        }
+
+        .hero h2 {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #ff4081;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 25px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #e91e63;
+        }
+
+        .section-title {
+            text-align: center;
+            color: #e91e63;
+            font-size: 30px;
+            margin: 35px 0;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            padding: 20px 7%;
+        }
+
+        .product {
+            background: white;
+            text-align: center;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px #0002;
+        }
+
+        .product img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .product h3 {
+            color: #d81b60;
+            margin: 12px;
+        }
+
+        .product p {
+            margin-bottom: 12px;
+        }
+
+        .services {
+            background: #ffe1eb;
+            padding: 30px 7%;
+            text-align: center;
+        }
+
+        .service-list {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .service {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            width: 220px;
+        }
+
+        footer {
+            background: #e91e63;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        @media(max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            .hero h2 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌸 Blessing Blossom</h1>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#flowers">Flowers</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+        <a href="login.html">Login</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <h2>Make Every Moment Special 🌹</h2>
+        <p>Beautiful Flowers For Your Beautiful Moments</p>
+        <a href="#flowers" class="btn">Shop Now</a>
+    </div>
+</section>
+
+<h2 class="section-title" id="flowers">Our Beautiful Flowers</h2>
+
+<section class="products">
+
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1494972308805-463bc619d34e?w=600" alt="Red Roses">
+        <h3>Red Roses</h3>
+        <p>Price: ₹499</p>
+        <button class="btn">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?w=600" alt="Tulips">
+        <h3>Beautiful Tulips</h3>
+        <p>Price: ₹599</p>
+        <button class="btn">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1494625927555-6ec4433b1571?w=600" alt="Pink Flowers">
+        <h3>Pink Bouquet</h3>
+        <p>Price: ₹799</p>
+        <button class="btn">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?w=600" alt="White Flowers">
+        <h3>White Lilies</h3>
+        <p>Price: ₹699</p>
+        <button class="btn">Add to Cart</button>
+    </div>
+
+</section>
+
+<section class="services" id="services">
+    <h2 class="section-title">Our Services</h2>
+
+    <div class="service-list">
+        <div class="service">
+            <h3>💐 Wedding Flowers</h3>
+            <p>Beautiful flowers for your special day.</p>
+        </div>
+
+        <div class="service">
+            <h3>🎁 Floral Gifts</h3>
+            <p>Special flower and chocolate gifts.</p>
+        </div>
+
+        <div class="service">
+            <h3>🚚 Home Delivery</h3>
+            <p>Fresh flowers delivered to your doorstep.</p>
+        </div>
+    </div>
+</section>
+
+<footer id="contact">
+    <h3>Blessing Blossom 🌸</h3>
+    <p>Contact: blessingblossom@gmail.com</p>
+    <p>© 2026 Blessing Blossom. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
